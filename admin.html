@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f6f7f2" />
+    <title>Sabor Admin — Boshqaruv paneli</title>
+    <script>document.documentElement.dataset.theme = localStorage.getItem("sabor-theme") || "light";</script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/admin.css?v=themes" />
+  </head>
+  <body class="admin-body">
+    <div class="admin-layout">
+      <aside class="admin-sidebar">
+        <a class="admin-brand" href="/" aria-label="Sabor bosh sahifa"><span class="brand-mark">s</span><span>sabor</span><small>ADMIN</small></a>
+        <div class="sidebar-label">ISH MAYDONI</div>
+        <nav class="admin-nav" aria-label="Boshqaruv bo‘limlari">
+          <button class="nav-item active" type="button" data-view="overview"><span class="nav-icon">▦</span>Umumiy ko‘rinish</button>
+          <button class="nav-item" type="button" data-view="restaurants"><span class="nav-icon">⌂</span>Restoranlar</button>
+          <button class="nav-item" type="button" data-view="reservations"><span class="nav-icon">▤</span>Bronlar</button>
+        </nav>
+        <div class="sidebar-bottom"><span class="online-dot"></span><span>Mahalliy demo rejim</span></div>
+      </aside>
+
+      <div class="admin-workspace">
+        <header class="admin-topbar">
+          <div class="breadcrumbs"><span>Sabor</span><span class="crumb-separator">/</span><strong id="breadcrumb-current">Umumiy ko‘rinish</strong></div>
+          <div class="topbar-actions"><button class="admin-theme-toggle" type="button" data-theme-toggle aria-label="Tungi ko‘rinishga o‘tish" title="Tungi ko‘rinish"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.9 13A9 9 0 0 1 11 3.1 9 9 0 1 0 20.9 13Z" /></svg></button><span class="demo-indicator">DEMO</span><a class="back-link" href="/">Saytni ko‘rish <span aria-hidden="true">↗</span></a></div>
+        </header>
+        <main class="admin-content" id="admin-content" aria-live="polite"></main>
+      </div>
+    </div>
+    <div id="modal-root"></div>
+    <div id="toast-root"></div>
+    <script type="module" src="/admin.js"></script>
+  </body>
+</html>

@@ -1,0 +1,290 @@
+[
+  {
+    "id": "mavsum",
+    "name": "Mavsum",
+    "neighborhood": "Yunusobod",
+    "cuisine": "Zamonaviy o‘zbek",
+    "price_level": 2,
+    "price_text": "120 000 so‘mdan",
+    "rating": 4.9,
+    "review_count": 284,
+    "tags": [
+      "Ochiq ayvon",
+      "Oilaviy"
+    ],
+    "cover": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1100&q=85",
+    "description": "Mahalliy masalliqlar va tanish ta’mlarga zamonaviy nigoh.",
+    "slots": [
+      "19:00",
+      "19:30",
+      "20:00",
+      "20:30"
+    ],
+    "menu": [
+      {
+        "category": "Gazak",
+        "name": "Qarsildoq qovoq",
+        "description": "Qatiqli ko‘kat sousi va qovurilgan urug‘lar bilan.",
+        "price": "42 000 so‘m"
+      },
+      {
+        "category": "Asosiy taom",
+        "name": "Qovoqli manti",
+        "description": "Yupqa xamir, sariyog‘ va yalpizli qatiq.",
+        "price": "68 000 so‘m"
+      },
+      {
+        "category": "Asosiy taom",
+        "name": "Ko‘mirda pishgan qo‘y go‘shti",
+        "description": "Sabzavotlar va tutatqi piyoz bilan.",
+        "price": "129 000 so‘m"
+      },
+      {
+        "category": "Shirinlik",
+        "name": "Asalli chak-chak",
+        "description": "Yong‘oq va qaymoqli muzqaymoq bilan.",
+        "price": "38 000 so‘m"
+      }
+    ]
+  },
+  {
+    "id": "sabo",
+    "name": "Sabo Garden",
+    "neighborhood": "Mirzo Ulug‘bek",
+    "cuisine": "O‘rta yer dengizi",
+    "price_level": 3,
+    "price_text": "180 000 so‘mdan",
+    "rating": 4.8,
+    "review_count": 196,
+    "tags": [
+      "Bog‘",
+      "Sokin muhit"
+    ],
+    "cover": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1100&q=85",
+    "description": "Bog‘ ichidagi yorug‘ makon, mavsumiy menyu va uzun kechki ovqatlar.",
+    "slots": [
+      "18:30",
+      "19:00",
+      "20:00",
+      "21:00"
+    ],
+    "menu": [
+      {
+        "category": "Gazak",
+        "name": "Burrata va shaftoli",
+        "description": "Rayhon, zaytun moyi va yangi uzilgan shaftoli.",
+        "price": "86 000 so‘m"
+      },
+      {
+        "category": "Asosiy taom",
+        "name": "Limonli dengiz bassi",
+        "description": "Ko‘katli kuskus va kapers sousi bilan.",
+        "price": "168 000 so‘m"
+      },
+      {
+        "category": "Asosiy taom",
+        "name": "Tovuq souvlaki",
+        "description": "Pita noni, tzatziki va grilda pishgan sabzavotlar.",
+        "price": "112 000 so‘m"
+      },
+      {
+        "category": "Shirinlik",
+        "name": "Pista panna cotta",
+        "description": "Malina va sitrus po‘stlog‘i bilan.",
+        "price": "54 000 so‘m"
+      }
+    ]
+  },
+  {
+    "id": "tandir",
+    "name": "Tandir & Co",
+    "neighborhood": "Shayxontohur",
+    "cuisine": "O‘zbek taomlari",
+    "price_level": 1,
+    "price_text": "85 000 so‘mdan",
+    "rating": 4.7,
+    "review_count": 352,
+    "tags": [
+      "Tandir",
+      "Tezkor xizmat"
+    ],
+    "cover": "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=1100&q=85",
+    "description": "Tandir noni, sekin pishgan go‘sht va samimiy mahalla muhiti.",
+    "slots": [
+      "18:00",
+      "18:30",
+      "19:30",
+      "20:00"
+    ],
+    "menu": [
+      {
+        "category": "Gazak",
+        "name": "Achchiq-chuchuk",
+        "description": "Piyoz va ko‘katli yangi pomidor salati.",
+        "price": "24 000 so‘m"
+      },
+      {
+        "category": "Asosiy taom",
+        "name": "Tandir qo‘y go‘shti",
+        "description": "Past haroratda pishgan go‘sht va piyozli qayla.",
+        "price": "118 000 so‘m"
+      },
+      {
+        "category": "Asosiy taom",
+        "name": "Qozon kabob",
+        "description": "Kartoshka va ziravorli qo‘y go‘shti.",
+        "price": "96 000 so‘m"
+      },
+      {
+        "category": "Non",
+        "name": "Tandir non",
+        "description": "Yangi yopilgan, kunjut va sedana sepilgan.",
+        "price": "12 000 so‘m"
+      }
+    ]
+  },
+  {
+    "id": "osteria",
+    "name": "Osteria Verde",
+    "neighborhood": "Yakkasaroy",
+    "cuisine": "Italyancha",
+    "price_level": 3,
+    "price_text": "210 000 so‘mdan",
+    "rating": 4.9,
+    "review_count": 143,
+    "tags": [
+      "Uy pastasi",
+      "Uchrashuv uchun"
+    ],
+    "cover": "https://images.unsplash.com/photo-1514933651103-005eec06c04b?auto=format&fit=crop&w=1100&q=85",
+    "description": "Qo‘lda yoyilgan pasta, kichik vino ro‘yxati va iliq xizmat.",
+    "slots": [
+      "19:00",
+      "19:30",
+      "20:30",
+      "21:00"
+    ],
+    "menu": [
+      {
+        "category": "Antipasti",
+        "name": "Burrata e pomodoro",
+        "description": "Burrata, rang-barang pomidor va rayhon.",
+        "price": "92 000 so‘m"
+      },
+      {
+        "category": "Pasta",
+        "name": "Tagliatelle al ragù",
+        "description": "Uy pastasi, sekin pishgan mol go‘shti sousi.",
+        "price": "128 000 so‘m"
+      },
+      {
+        "category": "Pasta",
+        "name": "Ravioli di ricotta",
+        "description": "Rikotta, ismaloq va jigarrang sariyog‘.",
+        "price": "116 000 so‘m"
+      },
+      {
+        "category": "Shirinlik",
+        "name": "Tiramisu Verde",
+        "description": "Espresso, mascarpone va kakao.",
+        "price": "49 000 so‘m"
+      }
+    ]
+  },
+  {
+    "id": "choyxona",
+    "name": "Choyxona 21",
+    "neighborhood": "Chilonzor",
+    "cuisine": "O‘zbek taomlari",
+    "price_level": 1,
+    "price_text": "70 000 so‘mdan",
+    "rating": 4.6,
+    "review_count": 418,
+    "tags": [
+      "Jonli musiqa",
+      "Katta dasturxon"
+    ],
+    "cover": "https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=1100&q=85",
+    "description": "Do‘stlar davrasi uchun keng dasturxon va klassik taomlar.",
+    "slots": [
+      "18:30",
+      "19:00",
+      "19:30",
+      "20:30"
+    ],
+    "menu": [
+      {
+        "category": "Salat",
+        "name": "Toshkent salati",
+        "description": "Mol go‘shti, rediska va yengil qaymoqli sous.",
+        "price": "39 000 so‘m"
+      },
+      {
+        "category": "Asosiy taom",
+        "name": "To‘y oshi",
+        "description": "Zirvak, mayiz va bedana tuxumi bilan.",
+        "price": "76 000 so‘m"
+      },
+      {
+        "category": "Asosiy taom",
+        "name": "Norin",
+        "description": "Qo‘lda kesilgan xamir va ot go‘shti qazi.",
+        "price": "68 000 so‘m"
+      },
+      {
+        "category": "Shirinlik",
+        "name": "Qaymoqli patir",
+        "description": "Tandirda pishgan patir va yangi qaymoq.",
+        "price": "32 000 so‘m"
+      }
+    ]
+  },
+  {
+    "id": "citrus",
+    "name": "Citrus Table",
+    "neighborhood": "Mirobod",
+    "cuisine": "Osiyo taomlari",
+    "price_level": 2,
+    "price_text": "140 000 so‘mdan",
+    "rating": 4.8,
+    "review_count": 227,
+    "tags": [
+      "Vegetarian tanlov",
+      "Teras"
+    ],
+    "cover": "https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=1100&q=85",
+    "description": "Yengil osiyo taomlari, tiniq lazzatlar va shahar manzarali teras.",
+    "slots": [
+      "18:00",
+      "19:00",
+      "20:00",
+      "20:30"
+    ],
+    "menu": [
+      {
+        "category": "Gazak",
+        "name": "Edamame va chili",
+        "description": "Dengiz tuzi va sitrus po‘stlog‘i bilan.",
+        "price": "36 000 so‘m"
+      },
+      {
+        "category": "Ramen",
+        "name": "Miso ramen",
+        "description": "Miso bulyoni, yumshoq tuxum va shiitake.",
+        "price": "94 000 so‘m"
+      },
+      {
+        "category": "Asosiy taom",
+        "name": "Teriyaki losos",
+        "description": "Guruch, bodring va uy teriyaki sousi.",
+        "price": "142 000 so‘m"
+      },
+      {
+        "category": "Shirinlik",
+        "name": "Matcha mochi",
+        "description": "Yumshoq guruch xamiri va matcha kremi.",
+        "price": "44 000 so‘m"
+      }
+    ]
+  }
+]
